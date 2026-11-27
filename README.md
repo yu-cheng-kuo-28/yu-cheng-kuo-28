@@ -12,7 +12,7 @@
 
 - 📝 I regularly write articles on [https://yc-kuo.medium.com](https://yc-kuo.medium.com/) (C++/C/ML blog in English with **315+** followers & 50+ articles)
 
-- 📜 Know about my experiences: [resume_YuCheng_Kuo_20261006](https://drive.google.com/file/d/11I2bAFlmPMh4pO5zU-5bN1wS3qTjEx88/view?usp=sharing)
+- 📜 Know about my experiences: [resume_YuCheng_Kuo_20261122](https://drive.google.com/file/d/1qHfssu-aUAYG9bbpNth87573nL8SABJN/view)
 
 - 📫 How to reach me: [Linkedin](https://www.linkedin.com/in/yu-cheng-kuo/) & **yc.kuo.28@gmail.com**
 
